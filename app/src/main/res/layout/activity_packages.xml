@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F6F2"
+    android:layoutDirection="rtl"
+    android:fitsSystemWindows="true"
+    android:paddingStart="18dp"
+    android:paddingEnd="18dp"
+    android:paddingTop="12dp">
+
+    <!-- HEADER ثابت -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_chip"
+            android:gravity="center"
+            android:text="›"
+            android:textColor="#24695C"
+            android:textSize="30sp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="الطرود والمساعدات"
+            android:textColor="#183B3A"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <View
+            android:layout_width="42dp"
+            android:layout_height="42dp"/>
+    </LinearLayout>
+
+    <!-- INTRO ثابت -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="اختر نوع المساعدة"
+        android:textColor="#183B3A"
+        android:textSize="25sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:text="تصفح أماكن توفر المساعدات والاحتياجات الأساسية."
+        android:textColor="#788681"
+        android:textSize="13sp"/>
+
+    <!-- قائمة المساعدات فقط هي التي تسكرل -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"
+        android:fillViewport="false"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="15dp">
+
+            <!-- CATEGORY 1 -->
+            <LinearLayout
+                android:id="@+id/categoryFood"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="🥫"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="طرود غذائية"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 2 -->
+            <LinearLayout
+                android:id="@+id/categoryClothes"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="👕"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="ملابس"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 3 -->
+            <LinearLayout
+                android:id="@+id/categoryMattresses"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="🛏️"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="فرشات ومخدات"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 4 -->
+            <LinearLayout
+                android:id="@+id/categoryBlankets"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="🧣"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="حرامات وبطانيات"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 5 -->
+            <LinearLayout
+                android:id="@+id/categoryTents"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="⛺"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="شوادر"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 6 -->
+            <LinearLayout
+                android:id="@+id/categoryHealth"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="🩹"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="طرود صحية"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 7 -->
+            <LinearLayout
+                android:id="@+id/categoryWomen"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="🌸"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="مستلزمات نسائية"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+            <!-- CATEGORY 8 -->
+            <LinearLayout
+                android:id="@+id/categoryChildren"
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_service_button"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_chip"
+                    android:gravity="center"
+                    android:text="🧸"
+                    android:textSize="27sp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="14dp"
+                    android:text="مستلزمات أطفال"
+                    android:textColor="#183B3A"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="‹"
+                    android:textColor="#34796D"
+                    android:textSize="27sp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
