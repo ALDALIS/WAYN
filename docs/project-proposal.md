@@ -3,6 +3,8 @@ Project Type: Native Android Application
 Platform: Android  
 Repository: https://github.com/ALDALIS/WAYN  
 Prepared by: Jamal Al-Dalis
+Student ID: 12021341
+
 ---
 1. Project Overview
 WAYN is an Android application designed to help people in Gaza find
